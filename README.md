@@ -7,7 +7,7 @@ Which stores get high traffic but low sales per daily customer?
 Power BI, DAX, Power Query, Excel
 
 ## Data
-896 stores (source: [Supermarket store branches https://www.kaggle.com/datasets/surajjha101/stores-area-and-sales-data]).
+896 stores (source: Supermarket store branches https://www.kaggle.com/datasets/surajjha101/stores-area-and-sales-data).
 
 ## Key Findings
 - 17 low performers average more daily customers than high performers (955 vs. 794)
